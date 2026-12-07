@@ -85,11 +85,12 @@ Everything profiled for Amdocs is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Amdocs connectX BSS Event API](https://apis.io/asyncapis/amdocs/amdocs-events-asyncapi/)
+- [Amdocs Webhooks](https://apis.io/asyncapis/amdocs/amdocs-webhooks/)
 
 #### Event channels (7)
 
@@ -109,11 +110,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Amdocs Agentic Access](https://apis.io/agentic-access/amdocs/amdocs-agentic-access/)
 
-#### JSON Schema (15)
+#### JSON Schema (23)
 
 The data models the API reads and writes.
 
 - [Amdocs Customer](https://apis.io/schemas/amdocs/amdocs-customer/)
+- [CustomerList](https://apis.io/schemas/amdocs/amdocs-customer-list/)
+- [CustomerRequest](https://apis.io/schemas/amdocs/amdocs-customer-request/)
+- [CustomerUpdate](https://apis.io/schemas/amdocs/amdocs-customer-update/)
+- [InvoiceList](https://apis.io/schemas/amdocs/amdocs-invoice-list/)
+- [ProductList](https://apis.io/schemas/amdocs/amdocs-product-list/)
+- [Subscription](https://apis.io/schemas/amdocs/amdocs-subscription/)
+- [SubscriptionList](https://apis.io/schemas/amdocs/amdocs-subscription-list/)
+- [SubscriptionRequest](https://apis.io/schemas/amdocs/amdocs-subscription-request/)
 - [Address](https://apis.io/schemas/amdocs/connectx-address/)
 - [Customer](https://apis.io/schemas/amdocs/connectx-customer/)
 - [CustomerList](https://apis.io/schemas/amdocs/connectx-customer-list/)
@@ -193,12 +202,13 @@ Postman and Open Collection request collections.
 - [Amdocs connectX BSS Billing Products API](https://apis.io/collections/amdocs/open-amdocs-products-api/)
 - [Amdocs connectX BSS Billing Subscriptions API](https://apis.io/collections/amdocs/open-amdocs-subscriptions-api/)
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Amdocs — asyncapi rules](https://apis.io/rules/amdocs/amdocs-asyncapi-spectral-rules/)
 - [Amdocs — jsonschema rules](https://apis.io/rules/amdocs/amdocs-jsonschema-spectral-rules/)
+- [Amdocs API Rules](https://apis.io/rules/amdocs/amdocs-rules/)
 - [Amdocs API Rules](https://apis.io/rules/amdocs/amdocs-spectral-rules/)
 
 #### Security (2)
@@ -239,11 +249,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.amdocs.com/)
 - [Documentation](https://knowledge.amdocs-dbs.com/)
 - [Getting started](https://developer.amdocs-dbs.com/reference/getting-started-with-your-api)
+- [Blog](https://www.amdocs.com/insights/blog/age-esim)
+- [Security](https://www.amdocs.com/partners/security)
+- [Terms of service](https://www.amdocs.com/terms-conditions)
+- [Privacy policy](https://www.amdocs.com/terms-conditions/privacy)
 - [GitHub](https://github.com/open-amdocs)
 
 ## API Evangelist rating
 
-**Kin Score 34.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.1** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -254,7 +268,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 39.3 |
 | Access clarity | 5.3 |
 
-**Agent readiness 21.9** — agent-aware
+**Agent readiness 22.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -277,6 +291,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 28.3** — Telecommunications
 
